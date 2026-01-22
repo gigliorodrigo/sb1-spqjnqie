@@ -1,0 +1,20 @@
+[build]
+command = "npx vite build"
+publish = "dist"
+
+[[redirects]]
+from = "https://casadoludo.com/*"
+to = "https://casadoludo.com.br/:splat"
+status = 301
+force = true
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
+
+[context]
+[context.production]
+[context.production.environment]
+VITE_SUPABASE_URL = "https://ufnaqahagttnsgzihvfv.supabase.co"
+VITE_SUPABASE_ANON_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVmbmFxYWhhZ3R0bnNnemlodmZ2Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjkwMzIzMDAsImV4cCI6MjA4NDYwODMwMH0.Iq88PDeItx7DdunfkuZiSe66E1OEg-hRZ5v8K8DYYMw"
